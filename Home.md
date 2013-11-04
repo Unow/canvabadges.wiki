@@ -2,7 +2,7 @@ Welcome to the canvabadges wiki!
 
 ## Running on something other than Heroku
 
-Made by @Kulgar:
+Made by [@Kulgar](https://github.com/Kulgar):
 
 Hi! 
 
@@ -63,6 +63,4 @@ To initialize your database. (All the tables will be created with correct column
 
 And that's it!
 
-I hope this little how to will help others! 
-
-Would you mind if I add it to the documentation of canvabadges? Or in the wiki? 
+I hope this little how to will help others!

@@ -2,7 +2,7 @@ Welcome to the canvabadges wiki!
 
 ## Running on something other than Heroku
 
-Made by [@Kulgar](https://github.com/Kulgar):
+Made by [@Kulgar](https://github.com/Kulgar) (copied/pasted from a mail):
 
 Hi! 
 

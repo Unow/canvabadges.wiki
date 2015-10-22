@@ -3,12 +3,15 @@
 I've created a little script and put it in my project root folder:
 
 ```bash
+# ruby_console.sh
 #!/bin/sh
 export RACK_ENV=production
 bundle exec irb -r ./canvabadges.rb
 ```
 
-It only set production environment and launch irb console loading canvabadges.rb file.
+It only set production environment and launch irb console loading canvabadges.rb file. When connected to your production app, just launch the script: ./ruby_console.sh
+
+Of course you have to set chmod properly (700 at least). 
 
 ## How to check your badge config domains
 

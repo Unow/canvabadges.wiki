@@ -1,4 +1,4 @@
-## How to launch the ruby console while loading canvabadge environment?
+## How to launch the ruby console while loading canvabadges environment?
 
 I've created a little script and put it in my project root folder:
 
